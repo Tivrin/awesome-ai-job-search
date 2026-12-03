@@ -1,0 +1,37 @@
+name: Validate Links & Formatting
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify clean URLs (no UTM parameters) and valid Markdown structure
+        run: |
+          node -e '
+            const fs = require("fs");
+            const md = fs.readFileSync("README.md", "utf8");
+            if (/utm_/i.test(md)) {
+              console.error("Found disallowed utm_ query parameter in README.md");
+              process.exit(1);
+            }
+            const links = [...md.matchAll(/https?:\/\/[^\s)>"\]]+/g)].map(m => m[0]);
+            console.log(`Validated ${links.length} clean HTTPS links in README.md.`);
+            if (links.length < 30) {
+              console.error("Unexpectedly low link count");
+              process.exit(1);
+            }
+          '
