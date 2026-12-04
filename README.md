@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-A curated, practical handbook of **ATS resume standards, 1-click portal autofill tools, compensation calculators, interview prep frameworks, job verification tools, MCP career agents, and direct company career portals** — maintained by [**Tivrin**](https://tivrin.com) (**490,000+ open job postings across 36,000+ employers**).
+A curated, practical handbook of **ATS resume standards, 1-click portal autofill tools, compensation calculators, interview prep frameworks, job verification tools, MCP career agents, and direct company career portals** — maintained by [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://tivrin.com"><img src="https://img.shields.io/badge/Platform-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Tivrin" /></a>
@@ -46,7 +46,7 @@ A curated, practical handbook of **ATS resume standards, 1-click portal autofill
 ### Tools
 
 - [**AI Job Copilot by Tivrin (Chrome Extension)**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) — Autofill job applications in **1 click** across Workday, Greenhouse, Lever, Ashby, Google Forms, and employer career portals from one structured profile. ([Overview](https://tivrin.com/extension))
-- [**Tivrin Web, iOS & Android**](https://tivrin.com) — Search **490,000+ open job postings across 36,000+ employers**, score resume fit, tailor CVs, and track every application across [Web](https://tivrin.com), [iOS](https://apps.apple.com/in/app/id6831881624), and [Android](https://play.google.com/store/apps/details?id=com.highlisted.app).
+- [**Tivrin Web, iOS & Android**](https://tivrin.com) — Search **600,000+ open opportunities across 33,000+ employers**, score resume fit, tailor CVs, and track every application across [Web](https://tivrin.com), [iOS](https://apps.apple.com/in/app/id6831881624), and [Android](https://play.google.com/store/apps/details?id=com.highlisted.app).
 
 ### How Major ATS Portals Parse Applications (Quick Reference)
 
@@ -161,7 +161,7 @@ Bookmark official career portals directly (and autofill them in 1 click with the
 | **Global Tech & Cloud** | [Google](https://www.google.com/about/careers/applications/) · [Microsoft](https://careers.microsoft.com/) · [Amazon](https://www.amazon.jobs/) · [Meta](https://www.metacareers.com/) · [Apple](https://jobs.apple.com/) · [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/careers/) · [Stripe](https://stripe.com/jobs) · [Atlassian](https://www.atlassian.com/company/careers) · [PayPal](https://careers.pypl.com/) · [Qualcomm](https://careers.qualcomm.com/) |
 | **India High-Growth & Fintech** | [Sarvam](https://www.sarvam.ai/careers) · [Razorpay](https://razorpay.com/jobs/) · [Zerodha](https://zerodha.com/careers/) · [Swiggy](https://careers.swiggy.com/) · [Zomato / Eternal](https://www.zomato.com/careers) · [PhonePe](https://www.phonepe.com/careers/) · [CRED](https://careers.cred.club/) · [Flipkart](https://www.flipkartcareers.com/) · [Zoho](https://www.zoho.com/careers/) |
 | **UAE & GCC Leaders** | [Careem](https://www.careem.com/en-AE/careers/) · [Noon](https://www.noon.com/uae-en/careers/) · [Talabat](https://careers.deliveryhero.com/) · [Emirates Group](https://www.emiratesgroupcareers.com/) · [G42](https://www.g42.ai/careers) · [Tabby](https://tabby.ai/en-AE/careers) |
-| **All 36,000+ Employers in One Search** | [**Tivrin Companies Directory**](https://tivrin.com/companies) · [**Browse All 490,000+ Open Jobs**](https://tivrin.com/jobs) |
+| **All 33,000+ Employers in One Search** | [**Tivrin Companies Directory**](https://tivrin.com/companies) · [**Browse All 600,000+ Open Opportunities**](https://tivrin.com/jobs) |
 
 ---
 
