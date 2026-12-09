@@ -12,12 +12,12 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-A curated, practical handbook of **ATS resume standards, 1-click portal autofill tools, compensation calculators, interview prep frameworks, job verification tools, MCP career agents, and direct company career portals** — maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
+A curated, practical handbook of **ATS resume standards, 1-click portal autofill tools, compensation calculators, interview prep frameworks, job verification tools, MCP career agents, and direct company career portals** — maintained by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://tivrin.com"><img src="https://img.shields.io/badge/Platform-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Tivrin" /></a>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Chrome Extension" /></a>
-  <a href="https://github.com/tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/MCP_Server-Claude_%26_ChatGPT-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
+  <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/MCP_Server-Claude_%26_ChatGPT-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Alerts" /></a>
 </p>
 
@@ -46,7 +46,7 @@ A curated, practical handbook of **ATS resume standards, 1-click portal autofill
 ### Tools
 
 - [**AI Job Copilot by Tivrin (Chrome Extension)**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) — Autofill job applications in **1 click** across Workday, Greenhouse, Lever, Ashby, Google Forms, and employer career portals from one structured profile. ([Overview](https://tivrin.com/extension))
-- [**Tivrin Web, iOS & Android**](https://tivrin.com) — Search **465,000+ open roles across 34,000+ employers in 21+ global markets**, score resume fit, tailor CVs, and track every application across [Web](https://tivrin.com), [Download Hub](https://tivrin.com/download), [iOS](https://apps.apple.com/in/app/id6831881624), and [Android](https://play.google.com/store/apps/details?id=com.highlisted.app).
+- [**Tivrin Web, iOS & Android**](https://tivrin.com) — Search **500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**, score resume fit, tailor CVs, and track every application across [Web](https://tivrin.com), [Download Hub](https://tivrin.com/download), [iOS](https://apps.apple.com/in/app/id6831881624), and [Android](https://play.google.com/store/apps/details?id=com.highlisted.app).
 
 ### How Major ATS Portals Parse Applications (Quick Reference)
 
@@ -84,8 +84,8 @@ A curated, practical handbook of **ATS resume standards, 1-click portal autofill
 
 Connect your AI assistant directly to live job indices, stated-pay benchmarks, and career workflows using the [Model Context Protocol (MCP)](https://modelcontextprotocol.io):
 
-- [**Tivrin MCP Server**](https://github.com/tivrin/tivrin-mcp-server) — Official remote Streamable HTTP MCP server for Claude, ChatGPT, Cursor, Windsurf, VS Code Copilot, and Gemini CLI ([Connector Setup](https://tivrin.com/connector)):
-  - **Instant no-auth endpoint**: `https://tivrin.com/mcp/public` (`search_jobs`, `get_job`, `list_fields`, `salary_for_role`, `get_market_salary_guide`)
+- [**Tivrin MCP Server**](https://github.com/Tivrin/tivrin-mcp-server) — Official remote Streamable HTTP MCP server for Claude, ChatGPT, Cursor, Windsurf, VS Code Copilot, and Gemini CLI ([Connector Setup](https://tivrin.com/connector)):
+  - **Instant no-auth endpoint**: `https://tivrin.com/mcp/public` (`9` zero-auth tools in `tivrin-mcp-server 1.3.1` via `npx -y github:Tivrin/tivrin-mcp-server`: `search_jobs`, `get_job`, `list_fields`, `salary_for_role`, `get_market_salary_guide`, `preview_candidate_demand`, `draft_job_post_link`, `sample_vetted_candidates`, `generate_blind_shortlist_link`)
   - **Full OAuth 2.1 endpoint**: `https://tivrin.com/mcp` (personalized matches, resume gap mapping, grounded cover letters, outreach notes, Chrome Copilot queue, tracker, and recruiter hiring tools)
 - [**Model Context Protocol (Official Spec & SDKs)**](https://github.com/modelcontextprotocol) — Protocol specification, TypeScript/Python SDKs, and reference servers.
 - [**Open Job Context Protocol (OJCP) Manifest**](https://tivrin.com/.well-known/ojcp.json) — Machine-readable manifest for autonomous job discovery agents.
@@ -143,8 +143,8 @@ Connect your AI assistant directly to live job indices, stated-pay benchmarks, a
 
 ## Live Open-Source Job Boards
 
-- [**`tivrin/india-fresher-off-campus-jobs-2026`**](https://github.com/tivrin/india-fresher-off-campus-jobs-2026) — Daily auto-updated board of 250+ verified India fresher, off-campus & internship openings (Software, AI, Data, Finance/CA, Core Engineering).
-- [**`tivrin/global-remote-jobs-2026`**](https://github.com/tivrin/global-remote-jobs-2026) — Daily auto-updated board of verified Remote Worldwide, UAE/GCC, and international visa-sponsored openings.
+- [**`tivrin/india-fresher-off-campus-jobs-2026`**](https://github.com/Tivrin/india-fresher-off-campus-jobs-2026) — Daily auto-updated board of 250+ verified India fresher, off-campus & internship openings (Software, AI, Data, Finance/CA, Core Engineering).
+- [**`tivrin/global-remote-jobs-2026`**](https://github.com/Tivrin/global-remote-jobs-2026) — Daily auto-updated board of verified Remote Worldwide, UAE/GCC, and international visa-sponsored openings.
 - [**`poteto/hiring-without-whiteboards`**](https://github.com/poteto/hiring-without-whiteboards) — Companies that interview engineers with practical, non-whiteboard technical assessments.
 - [**`remoteintech/remote-jobs`**](https://github.com/remoteintech/remote-jobs) — Semi-curated directory of remote-friendly technology companies and their stacks.
 - [**`SimplifyJobs/Summer2026-Internships`**](https://github.com/SimplifyJobs/Summer2026-Internships) — Community-maintained North America summer software internship tracker.
@@ -161,13 +161,13 @@ Bookmark official career portals directly (and autofill them in 1 click with the
 | **Global Tech & Cloud** | [Google](https://www.google.com/about/careers/applications/) · [Microsoft](https://careers.microsoft.com/) · [Amazon](https://www.amazon.jobs/) · [Meta](https://www.metacareers.com/) · [Apple](https://jobs.apple.com/) · [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/careers/) · [Stripe](https://stripe.com/jobs) · [Atlassian](https://www.atlassian.com/company/careers) · [PayPal](https://careers.pypl.com/) · [Qualcomm](https://careers.qualcomm.com/) |
 | **India High-Growth & Fintech** | [Sarvam](https://www.sarvam.ai/careers) · [Razorpay](https://razorpay.com/jobs/) · [Zerodha](https://zerodha.com/careers/) · [Swiggy](https://careers.swiggy.com/) · [Zomato / Eternal](https://www.zomato.com/careers) · [PhonePe](https://www.phonepe.com/careers/) · [CRED](https://careers.cred.club/) · [Flipkart](https://www.flipkartcareers.com/) · [Zoho](https://www.zoho.com/careers/) |
 | **UAE & GCC Leaders** | [Careem](https://www.careem.com/en-AE/careers/) · [Noon](https://www.noon.com/uae-en/careers/) · [Talabat](https://careers.deliveryhero.com/) · [Emirates Group](https://www.emiratesgroupcareers.com/) · [G42](https://www.g42.ai/careers) · [Tabby](https://tabby.ai/en-AE/careers) |
-| **All 34,000+ Employers in One Search** | [**Tivrin Companies Directory**](https://tivrin.com/companies) · [**Browse All 465,000+ Open Roles**](https://tivrin.com/jobs) |
+| **All 34,000+ Employers in One Search** | [**Tivrin Companies Directory**](https://tivrin.com/companies) · [**Browse All 500,000+ Verified Roles**](https://tivrin.com/jobs) |
 
 ---
 
 ## High-Leverage AI Prompts
 
-Pair these prompts with the [**Tivrin MCP Server**](https://github.com/tivrin/tivrin-mcp-server) in Claude, ChatGPT, or Cursor for live grounded job data:
+Pair these prompts with the [**Tivrin MCP Server**](https://github.com/Tivrin/tivrin-mcp-server) in Claude, ChatGPT, or Cursor for live grounded job data:
 
 1. **Precision Role Discovery**:
    > *"Use Tivrin to find remote backend or AI engineering roles posted in the last 14 days that match Python, TypeScript, and distributed systems. Rank the top 10 by requirement overlap with my resume."*
@@ -179,6 +179,14 @@ Pair these prompts with the [**Tivrin MCP Server**](https://github.com/tivrin/ti
    > *"Using the exact responsibilities and must-have stack from this Tivrin job posting, run a 5-question technical and behavioral mock interview one question at a time, scoring each answer on clarity, depth, and measurable impact."*
 
 ---
+
+
+## Tivrin Live Tools & Feeds (`500,000+` Verified Roles · `28` Markets)
+
+- **100%-Remote Global Jobs XML Feed (`10,700+` roles):** [`https://tivrin.com/feeds/generic-remote.xml`](https://tivrin.com/feeds/generic-remote.xml)
+- **Global Visa Sponsor & Eligibility Checker:** [tivrin.com/tools/visa-checker](https://tivrin.com/tools/visa-checker)
+- **ATS Resume vs JD Match:** [tivrin.com/tools/jd-match](https://tivrin.com/tools/jd-match)
+- **Global Offer Compare:** [tivrin.com/tools/offer-compare](https://tivrin.com/tools/offer-compare)
 
 ## Contributing
 
