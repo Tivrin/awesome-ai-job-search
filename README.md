@@ -15,9 +15,9 @@
 A curated, practical handbook of **ATS resume standards, 1-click portal autofill tools, compensation calculators, interview prep frameworks, job verification tools, MCP career agents, and direct company career portals** — maintained by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
-  <a href="https://tivrin.com"><img src="https://img.shields.io/badge/Platform-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Tivrin" /></a>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Chrome Extension" /></a>
-  <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/MCP_Server-Claude_%26_ChatGPT-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
+  <a href="https://tivrin.com"><img src="https://img.shields.io/badge/Platform-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=8FA2FF" alt="Tivrin" /></a>
+  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Chrome Extension" /></a>
+  <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/MCP_Server-Claude_%26_ChatGPT-111111?style=for-the-badge&logo=anthropic&logoColor=8FA2FF" alt="Tivrin MCP Server" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Alerts" /></a>
 </p>
 
